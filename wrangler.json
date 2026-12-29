@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "glypher",
+  "account_id": "77de391874633c9e729726540974e900",
   "compatibility_date": "2026-01-01",
   "assets": {
     "directory": "./dist",
